@@ -23,7 +23,7 @@ export function WhitelistManager() {
         setAdding(false);
       }
     },
-    [add, adding]
+    [add, adding],
   );
 
   const addDisabled = adding || !input.trim();
@@ -35,15 +35,31 @@ export function WhitelistManager() {
         borderTop: `1px solid ${colors.border}`,
       }}
     >
-      <h3 style={{ margin: `0 0 ${spacing.md}`, fontSize: fontSize.md, fontWeight: 600 }}>
+      <h3
+        style={{
+          margin: `0 0 ${spacing.md}`,
+          fontSize: fontSize.md,
+          fontWeight: 600,
+        }}
+      >
         Always keep these URLs
       </h3>
-      <p style={{ margin: `0 0 10px`, fontSize: fontSize.xs, color: colors.textMuted }}>
-        Tabs whose URL contains any of these will be kept when you use “Close everything but
-        whitelist”. You can use a full URL or a part (e.g. <code>github.com</code>).
+      <p
+        style={{
+          margin: `0 0 10px`,
+          fontSize: fontSize.xs,
+          color: colors.textMuted,
+        }}
+      >
+        Tabs whose URL contains any of these will be kept when you use “Close
+        everything but whitelist”. You can use a full URL or a part (e.g.{" "}
+        <code>github.com</code>). You can also add the current tab you are on
+        with the plus button in the header.
       </p>
 
-      <div style={{ display: "flex", gap: spacing.md, marginBottom: spacing.lg }}>
+      <div
+        style={{ display: "flex", gap: spacing.md, marginBottom: spacing.lg }}
+      >
         <input
           type="text"
           value={input}
@@ -93,7 +109,13 @@ export function WhitelistManager() {
         }}
       >
         {loading ? (
-          <p style={{ margin: 0, fontSize: fontSize.sm, color: colors.textMuted }}>
+          <p
+            style={{
+              margin: 0,
+              fontSize: fontSize.sm,
+              color: colors.textMuted,
+            }}
+          >
             Loading…
           </p>
         ) : entries.length === 0 ? (
