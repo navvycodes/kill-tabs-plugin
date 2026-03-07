@@ -2,7 +2,7 @@
   "name": "tab-trim-plugin",
   "displayName": "TabTrim",
   "version": "0.0.1",
-  "description": "This extension allows you to kill all tabs in the current window with a single click. You can configure what tabs to close and which ones to keep. It's a great way to quickly clean up your browsing session and free up memory.",
+  "description": "This extension allows you to trim your tabs. You can configure what tabs to close and which ones to keep.",
   "author": "Pranav Raman",
   "scripts": {
     "dev": "plasmo dev",
